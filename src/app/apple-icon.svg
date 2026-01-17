@@ -6,5 +6,8 @@
     </linearGradient>
   </defs>
   <rect width="180" height="180" rx="40" fill="url(#brandGradient)"/>
-  <text x="90" y="115" font-family="Georgia, serif" font-size="72" font-weight="500" fill="white" text-anchor="middle">SB</text>
+  <!-- S letter as path -->
+  <path d="M55 72C55 60 65 50 82 50C99 50 109 60 109 72C109 84 99 91 82 94C65 97 55 104 55 116C55 128 65 138 82 138C99 138 109 128 109 116" stroke="white" stroke-width="10" stroke-linecap="round"/>
+  <!-- B letter as path -->
+  <path d="M118 50V138M118 50H140C152 50 162 58 162 70C162 82 152 90 140 90H118M118 90H144C156 90 166 98 166 110C166 122 156 130 144 130H118" stroke="white" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
